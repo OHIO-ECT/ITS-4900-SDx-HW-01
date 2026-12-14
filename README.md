@@ -18,8 +18,8 @@
 
 -   Network diagram is at the end of this document.
 
--   Ohio University (OU), Domain Name Servers (DNS) are: 132.235.9.75
-    and 132.235.200.41
+-   Ohio University (OU), Domain Name Servers (DNS) are: 132.235.132.73
+    and 132.235.132.79
 
 -   On Blackboard each student has been issued a single static address in 132.235.207.128/25 network. Gateway follows class convention (ens192). **XXX** = Your personal 132.235.207.**XXX**/26 IP address.
 
@@ -100,8 +100,8 @@ set protocols static route 0.0.0.0/0 next-hop 132.235.207.254
 7.  Add nameservers. This only needs to be done once per router. (They may already be configured).
 Example:
 ```
-set system name-server 132.235.9.75
-set system name-server 132.235.200.41
+set system name-server 132.235.132.73
+set system name-server 132.235.132.79
 ```
 8.  Commit and save changes. Note and FIX any errors!
 
@@ -159,7 +159,7 @@ Example:
 sudo nmcli general hostname <PICK A HOSTNAME>
 sudo nmcli con mod "Wired connection 1" ipv4.addresses 100.70.MMM.Y/26
 sudo nmcli con mod "Wired connection 1" ipv4.gateway 100.70.MMM.Q
-sudo nmcli con mod "Wired connection 1" ipv4.dns 132.235.9.75
+sudo nmcli con mod "Wired connection 1" ipv4.dns 132.235.132.73
 sudo nmcli con mod "Wired connection 1" ipv4.method manual
 sudo nmcli connection down "Wired connection 1"
 sudo nmcli connection up "Wired connection 1"
